@@ -1,0 +1,2 @@
+# Verified Steam IDs. One ID64 per line.
+76561197983999638
